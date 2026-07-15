@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/anonymous/time-context-plugin",
+  "owner_kind": "personal_unknown",
+  "stars": 0,
+  "forks": 0,
+  "contributors": 1,
+  "commits": 2,
+  "license": "None",
+  "last_activity_days": null,
+  "stack_compatibility": "adjacent",
+  "notes": "Anonymized calibration fixture. Newborn + adjacent: no license, no activity tracked, useful problem (operator-relevant) but no adoption signals. Verifies null-handling of last_activity_days and that hard-skips can land on HARD SKIP despite higher stack_compatibility (6/10) when the other five components are zero."
+}

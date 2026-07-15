@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/anonymous-org/anonymous-official-skill-ecosystem",
+  "owner_kind": "org",
+  "stars": 14600,
+  "forks": 1100,
+  "contributors": 50,
+  "commits": 123,
+  "license": "Apache-2.0",
+  "last_activity_days": 7,
+  "stack_compatibility": "conceptual",
+  "notes": "Anonymized calibration fixture. Trust-heavy corner: well-known org + Apache-2.0 + active + zero-fit stack (operator runs a different platform). Verifies that high generic trust still yields DEFERRED verdict (38-45/50) when stack_compatibility is conceptual."
+}

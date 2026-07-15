@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-link-investigation"
+version = "2.0.0"
+description = "Hermes Agent skill for evaluating third-party links (repos, packages, articles) with an executable trust score and reproducible verdict."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Hermes Agent contributors" },
+]
+keywords = [
+    "hermes", "hermes-agent", "agent-skill",
+    "link-investigation", "github", "trust-score",
+    "due-diligence", "osint", "verdict-card",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/NousResearch/hermes-agent"
+Documentation = "https://hermes-agent.nousresearch.com/docs"
+Issues = "https://github.com/NousResearch/hermes-agent/issues"
+
+[tool.setuptools]
+packages = []
+include-package-data = true

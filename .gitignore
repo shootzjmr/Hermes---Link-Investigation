@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.coverage
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Secrets / local config
+.env
+.env.local
+*.key
+*.enc
+secrets/
+
+# Project artifacts
+*.log
+.cache/
+
+# Test outputs (keep fixtures; ignore results)
+test-fixtures/outputs/
